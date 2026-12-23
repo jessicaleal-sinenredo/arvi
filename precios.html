@@ -1,62 +1,142 @@
 <!doctype html>
 <html lang="es-CO">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#F8FAFC" />
-  <title>Precios ARVI | Agenda, automatización e IA para negocios en Colombia</title>
-  <meta name="description" content="Precios ARVI en Colombia: Agenda Esencial $490.000, Agenda Inteligente $890.000, ARVI Inicio $1.690.000, Pro $4.490.000 y proyectos a medida desde $8.990.000 COP." />
-  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
-  <link rel="canonical" href="https://arvi.rohigroup.co/precios" />
-  <link rel="stylesheet" href="/site.css" />
-  <style>
-    .pricing-page .hero-grid{min-height:620px;padding:58px 0 74px;gap:clamp(44px,6vw,82px);align-items:center}
-    .pricing-page .hero h1{max-width:760px;font-size:clamp(43px,5.1vw,66px);line-height:1.04;letter-spacing:-.028em}.pricing-page .hero h1 span{color:var(--arvi-green)}.pricing-page .hero-lead{max-width:700px}
-    .pricing-card{padding:30px;border:1px solid var(--line);border-radius:26px;background:var(--white);box-shadow:var(--shadow-md)}
-    .price-option{padding:16px 0;border-bottom:1px solid var(--line)}.price-option:first-of-type{padding-top:6px}.price-option:last-of-type{padding-bottom:0;border-bottom:0}.price-option h2,.price-option h3{margin:7px 0 8px;font-family:"Plus Jakarta Sans",sans-serif;line-height:1.08;letter-spacing:-.02em}.price-option h2{color:var(--arvi-green);font-size:clamp(28px,3vw,40px)}.price-option h3{color:var(--arvi-blue);font-size:clamp(24px,2.7vw,34px)}.price-option p{margin:0;color:var(--tech-500);line-height:1.6}.price-option .monthly{display:block;margin-top:8px;color:var(--tech-800);font-weight:700}
-    .agenda-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:34px}.price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
-    .plan{display:flex;flex-direction:column;min-height:500px;padding:30px;border:1px solid var(--line);border-radius:26px;background:#fff;box-shadow:var(--shadow-sm)}.plan.featured{border-color:#22c55e;box-shadow:0 22px 60px rgba(34,197,94,.14)}.plan .tag{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--arvi-green)}.plan h3{margin:10px 0 4px;font-family:"Plus Jakarta Sans",sans-serif;font-size:30px;color:var(--arvi-blue)}.plan .price{margin:22px 0 0;font-size:36px;font-weight:800;color:var(--tech-900);letter-spacing:-.03em}.plan .price-note{font-size:13px;color:var(--tech-500)}.plan ul{padding-left:20px;color:var(--tech-600);line-height:1.7}.plan .button{margin-top:auto;align-self:flex-start}
-    .monthly-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}.monthly-card{padding:24px;border:1px solid var(--line);border-radius:22px;background:#fff}.monthly-card strong{display:block;margin-top:6px;font-size:24px;color:var(--arvi-blue)}
-    .pricing-page .section-heading h2,.pricing-page .cta-box h2{letter-spacing:-.02em}.pricing-note{margin-top:24px;padding:20px 22px;border-left:4px solid var(--arvi-green);background:#f4fbf6;color:var(--tech-700);line-height:1.65}
-    @media(max-width:980px){.pricing-page .hero-grid{min-height:auto;padding:52px 0 66px}.pricing-card{max-width:680px}.price-grid,.agenda-grid,.monthly-grid{grid-template-columns:1fr}}@media(max-width:640px){.pricing-page .hero h1{font-size:42px;letter-spacing:-.018em}.pricing-card,.plan{padding:22px;border-radius:22px}}
-  </style>
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"Service",
-    "name":"ARVI — Agenda y automatización con IA para negocios",
-    "provider":{"@type":"Organization","@id":"https://www.rohigroup.co/#organization","name":"Rohi Group S.A.S.","url":"https://www.rohigroup.co/"},
-    "brand":{"@type":"Brand","@id":"https://arvi.rohigroup.co/#brand","name":"ARVI","url":"https://arvi.rohigroup.co/"},
-    "areaServed":{"@type":"Country","name":"Colombia"},
-    "offers":[
-      {"@type":"Offer","name":"ARVI Agenda Esencial","priceCurrency":"COP","price":"490000","description":"Implementación COP $490.000 + IVA. Operación COP $199.000 mensuales + IVA."},
-      {"@type":"Offer","name":"ARVI Agenda Inteligente","priceCurrency":"COP","price":"890000","description":"Implementación COP $890.000 + IVA. Operación COP $349.000 mensuales + IVA."},
-      {"@type":"Offer","name":"ARVI Inicio","priceCurrency":"COP","price":"1690000","description":"Implementación COP $1.690.000 + IVA. Operación desde COP $179.000 mensuales + IVA."},
-      {"@type":"Offer","name":"ARVI Pro","priceCurrency":"COP","price":"4490000","description":"Implementación COP $4.490.000 + IVA. Operación desde COP $449.000 mensuales + IVA."},
-      {"@type":"Offer","name":"ARVI a medida","priceCurrency":"COP","price":"8990000","description":"Implementaciones a medida desde COP $8.990.000 + IVA. Operación desde COP $799.000 mensuales + IVA según alcance."}
-    ]
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F8FAFC">
+<meta name="robots" content="noindex,nofollow">
+<title>Configura tu plan | ARVI</title>
+<meta name="description" content="Configura una base de WhatsApp y agrega las capacidades que necesita tu negocio.">
+<link rel="canonical" href="https://arvi.rohigroup.co/precios">
+<link rel="stylesheet" href="/site.css">
+<style>
+.pricing-page{background:#f8fafc}
+.preview-note{background:#eaf3fa;color:#003a70;padding:10px 18px;text-align:center;font-size:12px;font-weight:700}
+.price-intro{padding:70px 0 40px;text-align:center}.price-intro h1{font-family:"Plus Jakarta Sans",sans-serif;font-size:clamp(36px,5vw,60px);letter-spacing:-.045em;line-height:1.07;margin:15px auto;max-width:830px;color:var(--arvi-blue)}.price-intro h1 span{color:#168343}.price-intro p{max-width:650px;margin:14px auto;color:var(--tech-700);font-size:17px;line-height:1.6}
+.config{scroll-margin-top:90px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start;padding-bottom:70px}.config-main{min-width:0}.config h2{font-family:"Plus Jakarta Sans",sans-serif;color:var(--arvi-blue);font-size:24px;letter-spacing:-.02em;margin:25px 0 12px}.config h2:first-child{margin-top:0}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}.preset{border:1px solid var(--line);border-radius:999px;padding:10px 15px;background:#fff;color:var(--tech-700);font:600 13px Inter,system-ui;cursor:pointer}.preset[aria-pressed=true]{background:var(--arvi-blue);color:white;border-color:var(--arvi-blue)}
+.base-card{display:flex;justify-content:space-between;gap:18px;align-items:center;border:1px solid #b5dfc3;border-radius:18px;padding:23px;background:#eefbf1}.base-card strong,.option strong{display:block;color:var(--tech-900);font-size:16px}.base-card p,.option small{display:block;margin:7px 0 0;color:var(--tech-700);font-size:13px;line-height:1.5}.amount{font-weight:800;color:var(--arvi-blue);white-space:nowrap;font-variant-numeric:tabular-nums}
+.options{display:grid;gap:10px}.option{position:relative;display:grid;grid-template-columns:22px 1fr auto;align-items:start;gap:15px;background:white;border:1px solid var(--line);border-radius:15px;padding:18px;cursor:pointer}.option:has(input:checked){border-color:#22c55e;background:#f5fcf7;box-shadow:0 0 0 1px #22c55e}.option:has(input:disabled){background:#f0f4f8;cursor:not-allowed}.option input{margin:2px 0 0;width:19px;height:19px;accent-color:#168343}.option .amount{font-size:15px}.option:focus-within,.preset:focus-visible,.summary a:focus-visible{outline:3px solid #72a8da;outline-offset:3px}
+.summary{position:sticky;top:100px;border:1px solid var(--line);background:white;border-radius:24px;padding:25px;box-shadow:var(--shadow-md)}.summary h2{margin:0;font-size:21px}.summary .total{font-family:"Plus Jakarta Sans",sans-serif;color:var(--arvi-blue);font-size:clamp(34px,4vw,43px);font-weight:800;letter-spacing:-.045em;margin:18px 0 0}.summary .period{color:var(--tech-500);font-size:12px;margin:4px 0 18px}.summary-lines{list-style:none;margin:0 0 14px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.summary-lines li{display:flex;justify-content:space-between;gap:12px;font-size:13px;line-height:1.5;padding:6px 0}.summary-lines li strong{white-space:nowrap}.summary .button{width:100%;margin-top:10px;text-align:center}.fine{font-size:12px;line-height:1.55;color:var(--tech-700);margin:14px 0}.explain{margin:12px 0;color:var(--tech-700);font-size:13px;min-height:19px}.disclaimer{border-left:3px solid #22c55e;padding:12px 16px;background:#eefbf1;border-radius:0 12px 12px 0;font-size:13px;line-height:1.6;color:var(--tech-700);margin-top:18px}
+.enterprise{padding:44px 0;background:#eaf3fa}.enterprise-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}.enterprise h2{font-family:"Plus Jakarta Sans",sans-serif;color:var(--arvi-blue);font-size:clamp(24px,3vw,36px);letter-spacing:-.03em;margin:0 0 8px}.enterprise p{color:var(--tech-700);max-width:650px;margin:0;line-height:1.6}.questions{padding:56px 0}.questions h2{color:var(--arvi-blue);font-family:"Plus Jakarta Sans",sans-serif}.questions details{padding:18px 0;border-bottom:1px solid var(--line)}.questions summary{font-weight:700;cursor:pointer;color:var(--tech-900)}.questions details p{color:var(--tech-700);line-height:1.65}
+@media(max-width:850px){.config{grid-template-columns:1fr;gap:22px}.summary{position:static}.price-intro{padding:43px 0 28px}.enterprise-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.config{padding-bottom:42px}.base-card{align-items:flex-start;padding:17px}.option{grid-template-columns:20px 1fr;gap:8px 12px;padding:15px}.option .amount{grid-column:2}.summary{padding:20px}.base-card .amount{font-size:14px}}
+</style>
 </head>
 <body class="pricing-page">
-<header class="topbar"><div class="container nav-wrap"><a class="brand" href="/" aria-label="ARVI inicio"><span>ARVI</span></a><nav class="nav-links" aria-label="Navegación principal"><a href="/sectores/belleza">Agenda</a><a href="/sectores/hoteles">Recepción</a><a href="/automatizacion-procesos">Procesos</a><a href="/calculadora-roi">ROI</a></nav><a class="button button-small button-primary" href="https://wa.me/573183074381?text=Hola%2C%20quiero%20cotizar%20ARVI%20para%20mi%20negocio.">Cotizar</a></div></header>
-
+<header class="topbar"><div class="container nav-wrap">
+<a class="brand" href="/" aria-label="ARVI inicio"><span>ARVI</span></a>
+<nav class="nav-links" aria-label="Navegación principal"><a href="/#soluciones">Soluciones</a><a href="/#sectores">Sectores</a><a href="/precios" aria-current="page">Precios</a><a href="/recursos">Recursos</a></nav>
+<a class="button button-small button-primary" href="#configurador">Configurar plan</a></div></header>
+<div class="preview-note">Propuesta de tarifas · Borrador de revisión, no es una oferta vigente.</div>
 <main>
-<section class="hero"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow dark">Precios ARVI · Colombia</p><h1>Empieza pequeño o automatiza un proceso completo. <span>No es lo mismo.</span></h1><p class="hero-lead">ARVI tiene productos paquetizados para problemas muy concretos —como la agenda— y niveles de implementación para automatizaciones más amplias. Así no pagas un proyecto complejo cuando solo necesitas resolver una tarea repetitiva.</p><div class="hero-actions"><a class="button button-primary" href="#agenda">Ver ARVI Agenda</a><a class="button button-secondary" href="#automatizacion">Ver automatización general</a></div></div><aside class="pricing-card" aria-label="Resumen de precios ARVI"><p class="eyebrow dark">Puntos de entrada</p><div class="price-option"><span class="service-kicker">AGENDA ESENCIAL</span><h2>$490.000 COP</h2><p>Agenda determinística y estandarizada.</p><span class="monthly">$199.000 COP/mes + IVA</span></div><div class="price-option"><span class="service-kicker">AGENDA INTELIGENTE</span><h3>$890.000 COP</h3><p>Más flexibilidad conversacional sobre el mismo núcleo de agenda.</p><span class="monthly">$349.000 COP/mes + IVA</span></div><div class="price-option"><span class="service-kicker">AUTOMATIZACIÓN ARVI</span><h3>Desde $1.690.000 COP</h3><p>Atención, seguimiento, integraciones y procesos más amplios.</p><span class="monthly">Operación según alcance</span></div></aside></div></section>
-
-<section id="agenda" class="section light"><div class="container"><div class="section-heading split"><div><p class="eyebrow dark">ARVI Agenda</p><h2>Una forma simple y accesible de automatizar citas.</h2></div><p>ARVI Agenda es una solución especializada para negocios que viven de las citas: configura servicios, profesionales, horarios, bloqueos y reglas claras sin obligarte a contratar una automatización empresarial más compleja.</p></div><div class="agenda-grid"><article class="plan featured"><span class="tag">ARVI AGENDA ESENCIAL</span><h3>Agenda determinística</h3><div class="price">$490.000</div><div class="price-note">implementación + IVA</div><ul><li>Servicios y duración</li><li>Profesionales y horarios</li><li>Bloqueos y disponibilidad real</li><li>Agendar, confirmar, reprogramar y cancelar</li><li>Salida a atención humana</li><li>Flujo estandarizado y replicable</li></ul><div class="price-note"><strong>Operación: $199.000/mes + IVA</strong></div><a class="button button-primary" href="https://wa.me/573183074381?text=Hola%2C%20quiero%20cotizar%20ARVI%20Agenda%20Esencial.">Cotizar Esencial</a></article><article class="plan"><span class="tag">ARVI AGENDA INTELIGENTE</span><h3>Agenda + conversación flexible</h3><div class="price">$890.000</div><div class="price-note">implementación + IVA</div><ul><li>Todo el núcleo de Agenda Esencial</li><li>Mayor comprensión de solicitudes en lenguaje natural</li><li>Conversación menos rígida alrededor de la cita</li><li>Más contexto antes de ejecutar reglas</li><li>Base para evolucionar hacia otros flujos</li><li>La disponibilidad sigue siendo determinística</li></ul><div class="price-note"><strong>Operación: $349.000/mes + IVA</strong></div><a class="button button-primary" href="https://wa.me/573183074381?text=Hola%2C%20quiero%20cotizar%20ARVI%20Agenda%20Inteligente.">Cotizar Inteligente</a></article></div><div class="pricing-note"><strong>Clave:</strong> Agenda Esencial e Inteligente son productos empaquetados. Los planes de automatización de abajo sirven para procesos más amplios y no reemplazan esos dos productos.</div></div></section>
-
-<section id="automatizacion" class="section soft-section"><div class="container"><div class="section-heading"><p class="eyebrow dark">Automatización ARVI</p><h2>Cuando ya no estás resolviendo solo una agenda.</h2><p class="section-intro">Atención, clasificación, seguimiento, integraciones, reglas entre áreas y procesos específicos requieren más diseño e implementación.</p></div><div class="price-grid"><article class="plan"><span class="tag">ARVI INICIO</span><h3>Primer flujo</h3><div class="price">$1.690.000</div><div class="price-note">implementación + IVA</div><ul><li>WhatsApp como canal principal</li><li>3–5 flujos conversacionales</li><li>FAQ y contexto del negocio</li><li>1 integración</li><li>Handoff a persona</li><li>30 días de acompañamiento</li></ul><a class="button button-primary" href="https://wa.me/573183074381?text=Hola%2C%20quiero%20cotizar%20ARVI%20Inicio.">Cotizar Inicio</a></article><article class="plan featured"><span class="tag">ARVI PRO · RECOMENDADO</span><h3>Seguimiento + integraciones</h3><div class="price">$4.490.000</div><div class="price-note">implementación + IVA</div><ul><li>Todo lo de Inicio</li><li>Seguimiento y reglas avanzadas</li><li>2–3 integraciones</li><li>Rutas por intención o proceso</li><li>Capacitación al equipo</li><li>60 días de acompañamiento</li></ul><a class="button button-primary" href="https://wa.me/573183074381?text=Hola%2C%20quiero%20cotizar%20ARVI%20Pro.">Cotizar Pro</a></article><article class="plan"><span class="tag">ARVI A MEDIDA</span><h3>Procesos complejos</h3><div class="price">Desde $8.990.000</div><div class="price-note">implementación + IVA</div><ul><li>Varios flujos o áreas</li><li>Integraciones complejas</li><li>Módulos específicos</li><li>Rutas por proceso</li><li>Implementación acompañada</li><li>Alcance definido antes de iniciar</li></ul><a class="button button-primary" href="https://wa.me/573183074381?text=Hola%2C%20quiero%20cotizar%20ARVI%20a%20medida.">Cotizar a medida</a></article></div></div></section>
-
-<section class="section light"><div class="container"><div class="section-heading split"><div><p class="eyebrow dark">Operación mensual · automatización general</p><h2>Implementación y funcionamiento se cobran por separado.</h2></div><p>Estos niveles mensuales aplican a las automatizaciones generales de ARVI. Agenda Esencial e Inteligente tienen su propia mensualidad porque son productos paquetizados con un alcance distinto.</p></div><div class="monthly-grid"><article class="monthly-card"><span class="service-kicker">BASE</span><strong>$179.000 / mes + IVA</strong><p>Monitoreo, ajustes menores y soporte operativo.</p></article><article class="monthly-card"><span class="service-kicker">PRO</span><strong>$449.000 / mes + IVA</strong><p>Mejora continua, integraciones supervisadas y soporte prioritario.</p></article><article class="monthly-card"><span class="service-kicker">BUSINESS</span><strong>$799.000 / mes + IVA</strong><p>Mayor volumen, reporting y acompañamiento de operación.</p></article></div></div></section>
-
-<section class="section dark-section"><div class="container"><div class="section-heading split inverted"><div><p class="eyebrow">Qué mueve el precio</p><h2>La complejidad está en el proceso, no en cuántos mensajes escribe el bot.</h2></div><p>Integraciones, reglas, excepciones, volumen, soporte y evolución mueven el alcance. Por eso Agenda puede ser muy económica y una automatización multiárea no.</p></div><div class="flow"><div class="flow-item"><strong>Producto paquetizado</strong><span>Reglas repetibles + alcance cerrado</span></div><div class="flow-arrow">vs</div><div class="flow-item"><strong>Automatización general</strong><span>Diseño + integraciones + excepciones</span></div><div class="flow-arrow">→</div><div class="flow-item"><strong>Precio correcto</strong><span>Según complejidad real</span></div></div></div></section>
-
-<section class="section light"><div class="container"><div class="section-heading"><p class="eyebrow dark">Conectado con Rohi Group</p><h2>ARVI es la plataforma. Rohi diagnostica e implementa.</h2></div><div class="hero-actions"><a class="button button-primary" href="/diagnostico">Hacer diagnóstico ARVI</a></div></div></section>
-
-<section class="cta-section"><div class="container cta-box"><p class="eyebrow">Cotización con alcance</p><h2>Cuéntanos el problema y te decimos si necesitas Agenda o una automatización mayor.</h2><p>Si Agenda Esencial basta, no tiene sentido venderte ARVI Pro.</p><div class="hero-actions centered"><a class="button button-primary" href="https://wa.me/573183074381?text=Hola%2C%20quiero%20cotizar%20ARVI%20para%20mi%20negocio.">Solicitar cotización</a><a class="button button-secondary" href="/calculadora-roi">Calcular oportunidad</a></div></div></section>
+<section class="container price-intro">
+<p class="eyebrow dark">Planes ARVI</p>
+<h1>Empieza con WhatsApp.<br><span>Crece a tu ritmo.</span></h1>
+<p>Una base para organizar tus conversaciones, y módulos para automatizar lo que tu negocio necesita. Elige las capacidades y calcula tu mensualidad.</p>
+</section>
+<section id="configurador" class="container config">
+<div class="config-main">
+<h2>¿Qué tipo de negocio tienes?</h2>
+<div class="presets" role="group" aria-label="Configuraciones sugeridas">
+<button class="preset" data-preset="base" aria-pressed="true">Solo atención</button>
+<button class="preset" data-preset="ventas" aria-pressed="false">Ventas</button>
+<button class="preset" data-preset="belleza" aria-pressed="false">Belleza</button>
+<button class="preset" data-preset="salud" aria-pressed="false">Consultorios</button>
+<button class="preset" data-preset="hotel" aria-pressed="false">Hoteles</button>
+</div>
+<h2>Tu base</h2>
+<div class="base-card"><div><strong>ARVI Base</strong><p>Una línea de WhatsApp, bandeja de conversaciones, contactos y atención humana.</p></div><span class="amount" id="base-price"></span></div>
+<h2>Agrega capacidades</h2>
+<div id="module-options" class="options"></div>
+<p id="module-note" class="explain" aria-live="polite">Selecciona los módulos que necesita tu negocio.</p>
+<noscript><p>Activa JavaScript para calcular el estimado y configurar los módulos.</p></noscript>
+<div class="disclaimer">El precio de implementación se define al revisar el alcance. Los límites de uso, impuestos y costos de terceros (incluido Meta) están pendientes de confirmación. No se ofrece contratación automática en este borrador.</div>
+</div>
+<aside class="summary" aria-labelledby="summary-title">
+<h2 id="summary-title">Tu plan ARVI</h2>
+<div class="total" id="plan-total" role="status" aria-live="polite"></div>
+<p class="period">COP / mes · estimado sin impuestos ni consumos externos</p>
+<ul id="summary-lines" class="summary-lines"></ul>
+<p id="availability-note" class="fine" hidden>El módulo hotelero requiere confirmar disponibilidad e integración antes de cotizar.</p>
+<a id="quote-link" class="button button-primary" href="https://wa.me/573183074381">Solicitar cotización</a>
+<p class="fine">Al solicitar información, se abrirá WhatsApp con el resumen. Tú decides si lo envías.</p>
+</aside>
+</section>
+<section class="enterprise"><div class="container enterprise-inner"><div><h2>¿Necesitas algo más que un plan?</h2><p>Si tu proceso necesita integraciones, automatizaciones a medida o acompañamiento, diseñamos el alcance por separado. No tienes que pagar por eso si solo necesitas empezar.</p></div><a class="button button-primary" href="/diagnostico">Evaluar mi proceso</a></div></section>
+<section class="container questions"><h2>Preguntas frecuentes</h2>
+<details><summary>¿Puedo cambiar los módulos?</summary><p>El modelo propuesto permite configurar las capacidades al contratar y revisar cambios según tus necesidades. La política comercial final está pendiente.</p></details>
+<details><summary>¿La IA está incluida en todos los planes?</summary><p>La base no incluye IA general en esta propuesta. Agenda multiprofesional y Recepción Hotelera consideran IA para su propio flujo; no se suma el complemento general de IA. El alcance y consumo deben confirmarse.</p></details>
+<details><summary>¿La mensualidad incluye la implementación?</summary><p>No. Se cotiza por separado según las necesidades de configuración, integraciones y acompañamiento.</p></details>
+<details><summary>¿Puedo conectar mi número de WhatsApp?</summary><p>Evaluamos la elegibilidad del número y la configuración de WhatsApp Business Platform antes de iniciar.</p></details>
+</section>
 </main>
-
-<footer class="footer"><div class="container footer-grid"><div><a class="brand" href="/" aria-label="ARVI inicio"><span>ARVI</span></a><p>Tecnología amable para negocios reales. Una marca de Rohi Group S.A.S.</p></div><div><strong>Productos</strong><a href="/sectores/belleza">ARVI Agenda</a><a href="/sectores/hoteles">ARVI Recepción</a><a href="/automatizacion-procesos">ARVI a medida</a></div><div><strong>Decide</strong><a href="/precios">Precios</a><a href="/calculadora-roi">Calculadora ROI</a><a href="/diagnostico">Diagnóstico</a></div><div><strong>Rohi Group</strong><a href="https://www.rohigroup.co/">rohigroup.co</a></div></div></footer>
+<footer class="footer"><div class="container footer-grid"><div><a class="brand" href="/" aria-label="ARVI inicio"><span>ARVI</span></a><p>Automatiza y vive. Una marca de Rohi Group S.A.S.</p></div><div><strong>Sectores</strong><a href="/sectores/belleza">Belleza</a><a href="/sectores/consultorios">Consultorios</a><a href="/sectores/hoteles">Hoteles</a></div><div><strong>ARVI</strong><a href="/precios">Precios</a><a href="/diagnostico">Diagnóstico</a></div><div><strong>Rohi Group</strong><a href="https://www.rohigroup.co/">rohigroup.co</a></div></div></footer>
+<script>
+(() => {
+  "use strict";
+  const base = {name:"ARVI Base", price:89000};
+  const catalog = [
+    {id:"ia",name:"Asistente IA",price:59000,description:"Comprensión de consultas y respuestas según el contexto del negocio."},
+    {id:"ventas",name:"Seguimiento comercial",price:59000,description:"Organización de prospectos y seguimiento del proceso comercial."},
+    {id:"agenda",name:"Agenda individual",price:99000,description:"Citas, disponibilidad y confirmaciones para una agenda."},
+    {id:"multi",name:"Agenda multiprofesional",price:199000,description:"Servicios, horarios y disponibilidad por profesional. IA para agenda contemplada."},
+    {id:"pagos",name:"Órdenes y pagos",price:79000,description:"Órdenes, seguimiento del pago y revisión de comprobantes."},
+    {id:"hotel",name:"Recepción hotelera",price:169000,description:"Atención al huésped y consultas de reserva. IA contemplada. Integración por validar."}
+  ];
+  const presets={base:[],ventas:["ia","ventas"],belleza:["multi"],salud:["agenda","ia"],hotel:["hotel"]};
+  const fmt=n=>"$"+new Intl.NumberFormat("es-CO").format(n);
+  const selected=new Set();
+  const groups=["agenda","multi","hotel"];
+  const options=document.getElementById("module-options");
+  const inputs=new Map();
+  const presetButtons=[...document.querySelectorAll(".preset")];
+  document.getElementById("base-price").textContent=fmt(base.price)+"/mes";
+  for(const item of catalog){
+    const label=document.createElement("label");label.className="option";
+    const input=document.createElement("input");input.type="checkbox";input.value=item.id;
+    const description=document.createElement("div");
+    const name=document.createElement("strong");name.textContent=item.name;
+    const detail=document.createElement("small");detail.textContent=item.description;
+    description.append(name,detail);
+    const price=document.createElement("span");price.className="amount";price.textContent="+"+fmt(item.price);
+    label.append(input,description,price);options.append(label);inputs.set(item.id,input);
+    input.addEventListener("change",()=>{
+      if(input.checked){
+        if(groups.includes(item.id))groups.filter(id=>id!==item.id).forEach(id=>selected.delete(id));
+        selected.add(item.id);
+      }else selected.delete(item.id);
+      update();
+    });
+  }
+  function update(){
+    const includedIA=selected.has("multi")||selected.has("hotel");
+    if(includedIA)selected.delete("ia");
+    for(const [id,input] of inputs){input.checked=selected.has(id);input.disabled=id==="ia"&&includedIA;}
+    document.getElementById("module-note").textContent=includedIA?"Esta configuración contempla IA en su propio flujo; no necesitas sumar el asistente general.":"Agenda individual, multiprofesional y hotelera son alternativas dentro de este estimador.";
+    for(const button of presetButtons){
+      const p=presets[button.dataset.preset];button.setAttribute("aria-pressed",String(p.length===selected.size&&p.every(id=>selected.has(id))));
+    }
+    const items=[base,...catalog.filter(item=>selected.has(item.id))];
+    const total=items.reduce((sum,item)=>sum+item.price,0);
+    document.getElementById("plan-total").textContent=fmt(total);
+    const lines=document.getElementById("summary-lines");lines.replaceChildren();
+    for(const item of items){
+      const li=document.createElement("li");
+      const name=document.createElement("span");name.textContent=item.name;
+      const value=document.createElement("strong");value.textContent=fmt(item.price);
+      li.append(name,value);lines.append(li);
+    }
+    document.getElementById("availability-note").hidden=!selected.has("hotel");
+    const message="Hola, quisiera validar una cotización de ARVI. Configuración: "+items.map(item=>item.name).join(" + ")+". Estimado mensual de la propuesta: "+fmt(total)+" COP, pendiente de confirmación de alcance, impuestos y consumos.";
+    document.getElementById("quote-link").href="https://wa.me/573183074381?text="+encodeURIComponent(message);
+  }
+  function applyPreset(key){selected.clear();for(const id of presets[key]||[])selected.add(id);update();}
+  presetButtons.forEach(button=>button.addEventListener("click",()=>applyPreset(button.dataset.preset)));
+  const raw=new URLSearchParams(location.search).get("sector");
+  const aliases={belleza:"belleza",salud:"salud",consultorios:"salud",hoteles:"hotel",hotel:"hotel",ventas:"ventas"};
+  applyPreset(Object.hasOwn(aliases,raw)?aliases[raw]:"base");
+})();
+</script>
 </body>
 </html>
